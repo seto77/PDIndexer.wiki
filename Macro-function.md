@@ -1,6 +1,7 @@
-# PDI.File関数
-## PDI.File.GetFileName()
-## PDI.File.GetFileNames()
+## PDI.File関数
+### PDI.File.GetFileName()
+ファイルダイアログが開くので、ファイルを選択すると、ファイル名(フルパス)が返ります。
+### PDI.File.GetFileNames()
 PDI.File.GetDirectoryPath(string filename)
 
 PDI.File.ReadProfiles(string filename)
