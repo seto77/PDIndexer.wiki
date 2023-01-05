@@ -2,7 +2,8 @@
 ### PDI.File.GetFileName()
 ファイルダイアログが開くので、ファイルを選択すると、ファイル名(フルパス)が返ります。
 ### PDI.File.GetFileNames()
-PDI.File.GetDirectoryPath(string filename)
+ファイルダイアログが開くので、ファイルを複数選択すると、それらのファイル名(フルパス)が配列として返ります。
+### PDI.File.GetDirectoryPath(string filename)
 
 PDI.File.ReadProfiles(string filename)
 PDI.File.SaveProfiles(string filename)
