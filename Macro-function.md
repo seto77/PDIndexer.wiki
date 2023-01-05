@@ -1,4 +1,4 @@
-*PDI.File関数
+* PDI.File関数
 PDI.File.GetFileName()
 PDI.File.GetFileNames()
 PDI.File.GetDirectoryPath(string filename)
