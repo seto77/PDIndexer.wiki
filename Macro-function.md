@@ -1,4 +1,4 @@
-* PDI.File関数
+#PDI.File関数
 PDI.File.GetFileName()
 PDI.File.GetFileNames()
 PDI.File.GetDirectoryPath(string filename)
@@ -13,7 +13,7 @@ PDI.File.SaveMetafile(string filename)
 
 PDI.File.SaveText(string text, string filename)
 
-*PDI.Drawing関数
+#PDI.Drawing関数
 PDI.Drawing.SetBounds(int StartX, int EndX, int StartY, int EndY)
 PDI.Drawing.StartX # Set/get starting (left-side) value of X in drawing bounds.
 PDI.Drawing.EndX # Set/get ending (right-side) value of X in drawing bounds.
