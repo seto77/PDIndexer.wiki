@@ -1,6 +1,6 @@
 # PDI.File関数
-PDI.File.GetFileName()
-PDI.File.GetFileNames()
+## PDI.File.GetFileName()
+## PDI.File.GetFileNames()
 PDI.File.GetDirectoryPath(string filename)
 
 PDI.File.ReadProfiles(string filename)
