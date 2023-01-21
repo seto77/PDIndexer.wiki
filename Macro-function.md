@@ -4,17 +4,19 @@
 ### PDI.File.GetFileNames()
  - ファイルダイアログが開きます。複数のファイルを選択すると、それらのファイル名(フルパス)を配列として返します。
 ### PDI.File.GetDirectoryPath(string filename)
- - フルパスのファイル名を引数として、そのファイルのパスを返します。
+ - フルパスのファイル名を引数として、そのファイル置かれているディレクトリパスを返します。
 ### PDI.File.ReadProfiles(string filename)
-
+ - フルパスのファイル名を引数として、そのファイルをプロファイルとして開きます。filenameを省略した場合は、ファイルオープンダイアログが開きます。
 ### PDI.File.SaveProfiles(string filename)
-
-PDI.File.ReadCrystals(string filename)
-PDI.File.SaveCrystals(string filename)
-
-PDI.File.SaveMetafile(string filename)
-
-PDI.File.SaveText(string text, string filename)
+ - フルパスのファイル名を引数として、現在のプロファイルを保存します。filenameを省略した場合は、ファイルセーブダイアログが開きます。
+### PDI.File.ReadCrystals(string filename)
+ - フルパスのファイル名を引数として、そのファイルを結晶リストとして開きます。filenameを省略した場合は、ファイルオープンダイアログが開きます。
+### PDI.File.SaveCrystals(string filename)
+ - フルパスのファイル名を引数として、現在の結晶リストを保存します。filenameを省略した場合は、ファイルセーブダイアログが開きます。
+### PDI.File.SaveMetafile(string filename)
+ - フルパスのファイル名を引数として、現在の表示されているプロファイルや結晶ピークをメタファイルとして保存します。filenameを省略した場合は、ファイルセーブダイアログが開きます。
+### PDI.File.SaveText(string text, string filename)
+ - フルパスのファイル名を引数として、現在の結晶リストを保存します。filenameを省略した場合は、ファイルセーブダイアログが開きます。
 
 # PDI.Drawing関数
 PDI.Drawing.SetBounds(int StartX, int EndX, int StartY, int EndY)
