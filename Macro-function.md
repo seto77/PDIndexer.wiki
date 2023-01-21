@@ -76,7 +76,52 @@ index番目の結晶をチェックします。indexを省略した場合は、�
 ### PDI.CrystalList.Uncheck(int index)
 index番目の結晶をアンチェックします。indexを省略した場合は、現在選択されている結晶をアンチェックします。
 
-## PDI.Profile関数
+## PDI.Operator関数
 ### PDI.Profile.Comment
 選択しているプロファイルのコメントを取得/設定します。
 ### PDI.Profile.Name
+選択しているプロファイルの名前を取得/設定します。
+
+## PDI.ProfileOperator関数
+### PDI.ProfileOperator.Average(int[] indices, string output)
+indices(整数配列)で指定されたプロファイルの平均を計算し、outputで指定した名前のプロファイルとして出力します。
+### PDI.ProfileOperator.AddTwoProfiles(int index1, int index2, string output)
+index1(整数)とindex2で指定された二つのプロファイルの和を計算し、outputで指定した名前のプロファイルとして出力します。
+### PDI.ProfileOperator.SubtractTwoProfiles(int index1, int index2, string output)
+index1(整数)とindex2で指定された二つのプロファイルの差を計算し、outputで指定した名前のプロファイルとして出力します。
+### PDI.ProfileOperator.MultiplyTwoProfiles(int index1, int index2, string output)
+index1(整数)とindex2で指定された二つのプロファイルの積を計算し、outputで指定した名前のプロファイルとして出力します。
+### PDI.ProfileOperator.DivideTwoProfiles(int index1, int index2, string output)
+index1(整数)とindex2で指定された二つのプロファイルの商を計算し、outputで指定した名前のプロファイルとして出力します。
+### PDI.ProfileOperator.AddValueToProfile(int index1, double value, string output)
+index(整数)で指定されたプロファイルにvalue(実数)を掛けて、outputで指定した名前のプロファイルとして出力します。
+### PDI.ProfileOperator.MultiplyValueToProfile(int index1, double value, string output)
+index(整数)で指定されたプロファイルをvalue(実数)で割って、outputで指定した名前のプロファイルとして出力します。
+
+## PDI.ProfileList関数
+### PDI.ProfileList.Open()
+プロファイルリストウィンドウを開きます。
+### PDI.ProfileList.Close()
+プロファイルリストウィンドウを閉じます。
+### PDI.ProfileList.Count
+プロファイルの総数を取得します。
+### PDI.ProfileList.SelectedName
+現在選択されているプロファイルの名前を取得します。
+### PDI.ProfileList.SelectedIndex
+現在選択されているプロファイルの番号を取得します。あるいは番号を代入してプロファイルを選択します。
+### PDI.ProfileList.Select(int index)
+index(整数)番目のプロファイルを選択します。
+### PDI.ProfileList.Check(int index)
+index(整数)番目のプロファイルをチェックします。indexを省略した場合は現在選択されている結晶をチェックします。
+### PDI.ProfileList.Uncheck(int index)
+index(整数)番目のプロファイルをアンチェックします。indexを省略した場合は現在選択されている結晶をアンチェックします。
+### PDI.ProfileList.CheckAll()
+全てのプロファイルをチェックします。
+### PDI.ProfileList.UncheckAll()
+全てのプロファイルをアンチェックします。
+### PDI.ProfileList.DeleteAll()
+全てのプロファイルを削除します。
+### PDI.ProfileList.Delete(int index)
+index(整数)番目のプロファイルを削除します。
+
+## PDI.FittingClass関数
