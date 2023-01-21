@@ -1,4 +1,4 @@
-## PDI.File関数
+# PDI.File関数
 ### PDI.File.GetFileName()
 ファイルダイアログが開きます。単一のファイルを選択すると、ファイル名(フルパス)を返します。
 ### PDI.File.GetFileNames()
@@ -18,7 +18,7 @@
 ### PDI.File.SaveText(string text, string filename)
 text変数に格納された文字列を、filename(フルパス)で保存します。filenameを省略した場合は、ファイルセーブダイアログが開きます。
 
-## PDI.Drawing関数
+# PDI.Drawing関数
 ### PDI.Drawing.SetBounds(int StartX, int EndX, int StartY, int EndY)
 プロファイルの表示領域(X軸方向の上限/下限とY軸方向の上限/上限)を設定します。
 ### PDI.Drawing.StartX
@@ -38,7 +38,7 @@ Y軸の下限を設定/取得します。
 ### PDI.Drawing.MaximumY
 Y軸の上限を設定/取得します。
 
-## PDI.Crystal関数
+# PDI.Crystal関数
 ### PDI.Crystal.Name
 現在選択している結晶の名前を取得/設定します。
 ### PDI.Crystal.CellVolume
@@ -58,7 +58,7 @@ Y軸の上限を設定/取得します。
 ### PDI.Crystal.CellGamma
 現在選択している結晶の格子定数 γ (°)を取得します。
 
-## PDI.CrystalList関数
+# PDI.CrystalList関数
 ### PDI.CrystalList.Open()
 結晶リストウィンドウを開きます。
 ### PDI.CrystalList.Close()
@@ -76,13 +76,13 @@ index番目の結晶をチェックします。indexを省略した場合は、�
 ### PDI.CrystalList.Uncheck(int index)
 index番目の結晶をアンチェックします。indexを省略した場合は、現在選択されている結晶をアンチェックします。
 
-## PDI.Operator関数
+# PDI.Operator関数
 ### PDI.Profile.Comment
 選択しているプロファイルのコメントを取得/設定します。
 ### PDI.Profile.Name
 選択しているプロファイルの名前を取得/設定します。
 
-## PDI.ProfileOperator関数
+# PDI.ProfileOperator関数
 ### PDI.ProfileOperator.Average(int[] indices, string output)
 indices(整数配列)で指定されたプロファイルの平均を計算し、outputで指定した名前のプロファイルとして出力します。
 ### PDI.ProfileOperator.AddTwoProfiles(int index1, int index2, string output)
@@ -98,7 +98,7 @@ index(整数)で指定されたプロファイルにvalue(実数)を掛けて、
 ### PDI.ProfileOperator.MultiplyValueToProfile(int index1, double value, string output)
 index(整数)で指定されたプロファイルをvalue(実数)で割って、outputで指定した名前のプロファイルとして出力します。
 
-## PDI.ProfileList関数
+# PDI.ProfileList関数
 ### PDI.ProfileList.Open()
 プロファイルリストウィンドウを開きます。
 ### PDI.ProfileList.Close()
@@ -124,4 +124,4 @@ index(整数)番目のプロファイルをアンチェックします。index�
 ### PDI.ProfileList.Delete(int index)
 index(整数)番目のプロファイルを削除します。
 
-## PDI.FittingClass関数
+# PDI.FittingClass関数
