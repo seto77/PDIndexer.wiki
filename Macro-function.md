@@ -112,9 +112,9 @@ index(整数)で指定されたプロファイルをvalue(実数)で割って、
 ### PDI.ProfileList.Select(int index)
 index(整数)番目のプロファイルを選択します。
 ### PDI.ProfileList.Check(int index)
-index(整数)番目のプロファイルをチェックします。indexを省略した場合は現在選択されている結晶をチェックします。
+index(整数)番目のプロファイルをチェックします。indexを省略した場合は現在選択されているプロファイルをチェックします。
 ### PDI.ProfileList.Uncheck(int index)
-index(整数)番目のプロファイルをアンチェックします。indexを省略した場合は現在選択されている結晶をアンチェックします。
+index(整数)番目のプロファイルをアンチェックします。indexを省略した場合は現在選択されているプロファイルをアンチェックします。
 ### PDI.ProfileList.CheckAll()
 全てのプロファイルをチェックします。
 ### PDI.ProfileList.UncheckAll()
@@ -124,4 +124,44 @@ index(整数)番目のプロファイルをアンチェックします。index�
 ### PDI.ProfileList.Delete(int index)
 index(整数)番目のプロファイルを削除します。
 
-# PDI.FittingClass関数
+# PDI.Fitting関数
+### PDI.Fitting.Open() 
+ピークフィッティングウィンドウを開きます。
+### PDI.Fitting.Close() 
+ピークフィッティングウィンドウを閉じます。
+### PDI.Fitting.Select(int index)
+index(整数)番目の結晶面を選択します。
+### PDI.Fitting.SelectedIndex
+現在選択されている結晶面の番号を取得します。あるいは番号を代入して結晶面を選択します。
+### PDI.Fitting.Check(int index)
+index(整数)番目の結晶面をチェックします。indexを省略した場合は現在選択されている結晶面をチェックします。
+### PDI.Fitting.Uncheck(int index)
+index(整数)番目の結晶面をアンチェックします。indexを省略した場合は現在選択されている結晶面をアンチェックします。
+### PDI.Fitting.Range(double value)
+選択した結晶面のフィッティング範囲を指定します。
+### PDI.Fitting.Apply()
+最適化した格子定数を選択した結晶に適用します。
+
+### PDI.Sequential関数
+### PDI.Sequential.Open() 
+連続解析ウィンドウを開きます。
+### PDI.Sequential.Close()
+連続解析ウィンドウを閉じます。
+### PDI.Sequential.Execute()
+連続解析を実行します。
+### PDI.Sequential.GetCSV_2theta()
+連続解析の結果(2theta)をcsv形式で取得します。 
+### PDI.Sequential.GetCSV_D() 
+連続解析の結果(d値)をcsv形式で取得します。 
+### PDI.Sequential.GetCSV_FWHM()
+連続解析の結果(半値全幅)をcsv形式で取得します。 
+### PDI.Sequential.GetCSV_Intensity()
+連続解析の結果(ピーク強度)をcsv形式で取得します。 
+### PDI.Sequential.GetCSV_CellConstants()
+連続解析の結果(格子定数)をcsv形式で取得します。 
+### PDI.Sequential.GetCSV_Pressure()
+連続解析の結果(圧力)をcsv形式で取得します。 
+### PDI.Sequential.GetCSV_Singh()
+連続解析の結果(Singh equation)をcsv形式で取得します。 
+
+
